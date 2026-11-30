@@ -16,6 +16,7 @@ if(!isset($_GET['numero'])){
     exit();
     }
     $numero=$_GET['numero'];
+
     
     function ePar($n){
     if($n % 2 == 0){
