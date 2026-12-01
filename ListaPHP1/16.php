@@ -9,15 +9,15 @@
     <h1>Usuários cadastrados</h1>
 
     <?php
-    $conexao = new mysqli('127.0.0.1', 'root', '', 'meu_banco', 3306);
+    $conexao = new mysqli('127.0.0.1', 'root', '', 'meu_sql', 3306);
 
     if ($conexao->connect_error) {
-        echo '<p>Erro ao conectar ao banco de dados.</p>';
+        echo '<p>Falha ao conectar ao banco de dados.</p>';
     } else {
         $resultado = $conexao->query('SELECT * FROM usuarios');
 
         if (!$resultado) {
-            echo '<p>Erro ao buscar os dados.</p>';
+            echo '<p>Falha ao buscar os dados.</p>';
         } elseif ($resultado->num_rows === 0) {
             echo '<p>A tabela está vazia.</p>';
         } else {
